@@ -1,4 +1,4 @@
-## Docker
+# Docker
 
 - 起動中コンテナ確認
 
@@ -36,11 +36,13 @@
 
 `docker rmi <イメージID>`
 
-## docker-compose
+# docker-compose
 
 - コンテナ確認
 
 `docker-compose ps`
+
+`docker-compose ps -a`
 
 - イメージ作成
 
