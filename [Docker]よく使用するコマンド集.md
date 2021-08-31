@@ -1,3 +1,5 @@
+## Docker
+
 - 起動中コンテナ確認
 
 `docker ps`
@@ -10,6 +12,18 @@
 
 `docker images`
 
+- コンテナ起動
+
+`docker run --name <コンテナ名> <イメージ名>:<タグ名>　<コンテナ起動直後のコマンド>`
+
+- コンテナ起動
+
+`docker start <コンテナID>`
+
+- コンテナ停止
+
+`docker stop <コンテナID>`
+
 - コンテナにログイン(コンテナ起動中)
 
 `docker exec <サービス名> -it bin/bash`
@@ -21,6 +35,8 @@
 - イメージ削除
 
 `docker rmi <イメージID>`
+
+## docker-compose
 
 - コンテナ確認
 
