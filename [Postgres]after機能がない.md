@@ -1,2 +1,5 @@
 mysqlにはafter機能があるのでカラムの位置指定は可能だが、postgresにはafter機能がないのでカラムの位置指定はできない
 なので、Railsでのカラム追加でもafterを使用しても位置変更はできない
+
+# 参考記事
+[Railsのmigration時にafterを指定しても、場所指定できない（PostgreSQL）](https://qiita.com/hondy12345/items/59a2a2686a78b13b80e0)
